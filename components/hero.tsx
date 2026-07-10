@@ -1,21 +1,10 @@
-import Image from 'next/image'
 import { Clock, Phone, ShieldCheck, Star } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
-      <div className="absolute inset-0">
-        <Image
-          src="/plumber-hero.png"
-          alt="Professional plumber servicing a residential water heater"
-          fill
-          priority
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
-      </div>
+      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/40" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-40">
         <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">

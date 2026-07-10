@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { BadgeCheck, Clock, DollarSign, ThumbsUp } from 'lucide-react'
 
 const REASONS = [
@@ -27,16 +26,7 @@ const REASONS = [
 export function WhyUs() {
   return (
     <section id="why-us" className="border-y border-border bg-card/40">
-      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border">
-          <Image
-            src="/drain-cleaning.png"
-            alt="Technician clearing a clogged drain with a professional auger"
-            fill
-            className="object-cover"
-          />
-        </div>
-
+      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:items-center lg:gap-16 lg:px-8">
         <div>
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">
             Why RapidFlow

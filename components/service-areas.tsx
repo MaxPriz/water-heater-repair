@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { MapPin } from 'lucide-react'
 
 const AREAS = [
@@ -19,7 +18,7 @@ const AREAS = [
 export function ServiceAreas() {
   return (
     <section id="areas" className="border-y border-border bg-card/40">
-      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div>
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">
             Service Areas
@@ -40,15 +39,6 @@ export function ServiceAreas() {
               </li>
             ))}
           </ul>
-        </div>
-
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border">
-          <Image
-            src="/service-van.png"
-            alt="RapidFlow service van ready for a call"
-            fill
-            className="object-cover"
-          />
         </div>
       </div>
     </section>
