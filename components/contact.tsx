@@ -16,7 +16,7 @@ const SERVICE_OPTIONS = [
 const CONTACT_DETAILS = [
   { icon: Phone, label: 'Call 24/7', value: '(800) 555-0199', href: 'tel:18005550199' },
   { icon: Mail, label: 'Email', value: 'help@rapidflow.com', href: 'mailto:help@rapidflow.com' },
-  { icon: MapPin, label: 'Office', value: '1420 Industrial Ave' },
+  { icon: MapPin, label: 'Office', value: '22444 Buli Ln, Bolingbrook, IL 60490' },
   { icon: Clock, label: 'Hours', value: 'Open 24 hours, 7 days' },
 ]
 

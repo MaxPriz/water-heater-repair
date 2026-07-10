@@ -61,7 +61,7 @@ export function Hero() {
             {[
               { icon: Clock, label: 'Response', value: '60 min' },
               { icon: ShieldCheck, label: 'Licensed', value: 'Insured' },
-              { icon: Star, label: 'Rated', value: '4.9/5' },
+              { icon: Star, label: 'Rated', value: '5/5' },
             ].map((stat) => (
               <div key={stat.label} className="flex flex-col gap-1">
                 <stat.icon className="size-5 text-primary" />
