@@ -17,7 +17,7 @@ export function SiteFooter() {
                 <Droplets className="size-5" />
               </span>
               <span className="text-lg font-bold tracking-tight">
-                Rapid<span className="text-primary">Flow</span>
+                Bolingbrook Plumbing
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -53,7 +53,7 @@ export function SiteFooter() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            {`\u00A9 ${new Date().getFullYear()} RapidFlow Plumbing. Licensed & Insured. Lic #PL-000000.`}
+            {`\u00A9 ${new Date().getFullYear()} Bolingbrook Plumbing. Licensed & Insured. Lic #PL-000000.`}
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-foreground">

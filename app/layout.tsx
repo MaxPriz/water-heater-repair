@@ -7,7 +7,7 @@ const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  title: 'RapidFlow | Water Heater Repair & Drain Cleaning',
+  title: 'Bolingbrook Plumbing | Water Heater Repair & Drain Cleaning',
   description:
     '24/7 emergency water heater repair, installation, and professional drain cleaning. Licensed, insured, and fast. Same-day service you can trust.',
   generator: 'v0.app',

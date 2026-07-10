@@ -3,7 +3,7 @@ import { Star } from 'lucide-react'
 const REVIEWS = [
   {
     quote:
-      'Woke up to no hot water before work. Called RapidFlow and a tech was at my door within the hour. Fixed and gone by breakfast. Incredible.',
+      'Woke up to no hot water before work. Called Bolingbrook Plumbing and a tech was at my door within the hour. Fixed and gone by breakfast. Incredible.',
     name: 'Sarah M.',
     role: 'Homeowner, Riverside',
   },

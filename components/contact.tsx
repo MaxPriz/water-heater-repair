@@ -15,7 +15,7 @@ const SERVICE_OPTIONS = [
 
 const CONTACT_DETAILS = [
   { icon: Phone, label: 'Call 24/7', value: '+1 (331) 226-1424', href: 'tel:+13312261424' },
-  { icon: Mail, label: 'Email', value: 'help@rapidflow.com', href: 'mailto:help@rapidflow.com' },
+  { icon: Mail, label: 'Email', value: 'help@bolingbrookplumbing.com', href: 'mailto:help@bolingbrookplumbing.com' },
   { icon: MapPin, label: 'Office', value: '22444 Buli Ln, Bolingbrook, IL 60490' },
   { icon: Clock, label: 'Hours', value: 'Open 24 hours, 7 days' },
 ]
