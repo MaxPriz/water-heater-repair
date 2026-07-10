@@ -1,18 +1,18 @@
 import { MapPin } from 'lucide-react'
 
 const AREAS = [
-  'Downtown',
-  'Riverside',
-  'Oakwood',
-  'Maple Heights',
-  'Lakeshore',
-  'Fairview',
-  'Westgate',
-  'Brookhaven',
-  'Sunnyvale',
-  'Hillcrest',
-  'Cedar Park',
-  'Northfield',
+  'Bolingbrook',
+  'Downers Grove',
+  'Woodridge',
+  'Darien',
+  'Naperville',
+  'Aurora',
+  'Plainfield',
+  'Wheaton',
+  'Hinsdale',
+  'Glen Ellyn',
+  'Lisle',
+  'Warrenville',
 ]
 
 export function ServiceAreas() {
