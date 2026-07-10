@@ -22,9 +22,7 @@ export function SiteHeader() {
           <span className="flex size-9 items-center justify-center rounded-md bg-primary text-primary-foreground">
             <Droplets className="size-5" />
           </span>
-          <span className="text-lg font-bold tracking-tight">
-            Rapid<span className="text-primary">Flow</span>
-          </span>
+          <span className="text-lg font-bold tracking-tight">Water Heater Repair And Drain Cleaning</span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">

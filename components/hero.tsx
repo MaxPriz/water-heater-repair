@@ -30,7 +30,7 @@ export function Hero() {
           <h1 className="mt-6 text-balance text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             Hot water back.
             <br />
-            <span className="text-primary">Drains flowing.</span> Fast.
+            <span className="text-primary">Drains Draining.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
