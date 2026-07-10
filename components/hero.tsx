@@ -27,7 +27,7 @@ export function Hero() {
             24/7 Emergency Service
           </span>
 
-          <h1 className="mt-6 text-balance text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="mt-6 text-balance text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Hot water back.Drains Draining.
           </h1>
 
@@ -41,10 +41,10 @@ export function Hero() {
               size="lg"
               className="h-12 px-6 text-base"
               nativeButton={false}
-              render={<a href="tel:18005550199" />}
+              render={<a href="tel:+13312261424" />}
             >
               <Phone className="size-5" />
-              {'Call (800) 555-0199'}
+              {'+1 (331) 226-1424'}
             </Button>
             <Button
               size="lg"

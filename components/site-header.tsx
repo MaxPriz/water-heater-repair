@@ -39,11 +39,11 @@ export function SiteHeader() {
 
         <div className="hidden items-center gap-3 md:flex">
           <a
-            href="tel:18005550199"
+            href="tel:+13312261424"
             className="flex items-center gap-2 text-sm font-semibold text-foreground"
           >
             <Phone className="size-4 text-primary" />
-            {'(800) 555-0199'}
+            {'+1 (331) 226-1424'}
           </a>
           <Button size="lg" nativeButton={false} render={<a href="#contact" />}>
             Book Service
@@ -75,11 +75,11 @@ export function SiteHeader() {
               </a>
             ))}
             <a
-              href="tel:18005550199"
+              href="tel:+13312261424"
               className="mt-2 flex items-center gap-2 rounded-md px-3 py-2 text-sm font-semibold text-foreground"
             >
               <Phone className="size-4 text-primary" />
-              {'(800) 555-0199'}
+              {'+1 (331) 226-1424'}
             </a>
             <Button
               className="mt-1 w-full"
