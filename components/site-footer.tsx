@@ -24,11 +24,11 @@ export function SiteFooter() {
               Licensed water heater repair and drain cleaning, available 24/7 across the metro.
             </p>
             <a
-              href="tel:18005550199"
+              href="tel:+13312261424"
               className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-foreground"
             >
               <Phone className="size-4 text-primary" />
-              {'(800) 555-0199'}
+              {'+1 (331) 226-1424'}
             </a>
           </div>
 
